@@ -2,8 +2,8 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-[#f0f4f8] font-sans">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white">
+    <div className="flex flex-col flex-1 items-center justify-center bg-[#e0e7ff] font-sans min-h-screen">
+      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white rounded-xl shadow-sm">
         <Image
           className="dark:invert"
           src="/next.svg"
